@@ -1,22 +1,5 @@
 {
  "format": 1,
- "generated_at": 1797821610,
- "mods": {
-  "test:nova-report-check": {
-   "malicious": 1,
-   "bug": 0,
-   "confirmed": false,
-   "items": [
-    {
-     "kind": "malicious",
-     "version": "1.0",
-     "title": "[MALICIOUS] NOVA report pipeline test",
-     "url": "https://github.com/UrFavOperator/nova-catalog/issues/2",
-     "at": "2026-12-21T02:53:04Z",
-     "confirmed": false,
-     "open": true
-    }
-   ]
-  }
- }
+ "generated_at": 1797821644,
+ "mods": {}
 }
