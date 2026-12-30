@@ -13,14 +13,15 @@ downloads, so it doesn't have to search GitHub itself. It's rebuilt automaticall
 
 ## Reporting a mod
 
-Use **REPORT** on a mod's page in NOVA. It opens a pre-filled issue here (you need a GitHub account), so every
-report is public and each account counts once per mod. NOVA shows the counts on mod cards and warns before
-installing a reported mod.
+Use **REPORT A PROBLEM** on a mod's page in NOVA. It opens a pre-filled issue here (you need a GitHub account), so
+every report is public and each account counts once per mod. Reasons: malicious, known bug, unfair advantage,
+stolen assets, breaks the EULA, undeclared AI use. NOVA shows the counts on mod cards and warns before installing a
+reported mod.
 
 - Taking a report back: close your issue.
-- Maintainers: add the `confirmed` label to a malicious report once it's verified. NOVA then marks the mod
-  CONFIRMED MALICIOUS, even after the issue is closed. Close a report without `confirmed` to reject it, or once a
-  bug is fixed.
-
-Everything here is public information from GitHub, Nexus Mods and the Steam Workshop. All mods belong to their
-authors.
+- 3 or more malicious reports hold a mod for review: NOVA's safe browsing hides it until a maintainer decides.
+- Maintainers: add the `confirmed` label once a report is verified; it stays in effect after the issue is closed.
+  - confirmed **malicious**, **stolen assets** or **breaks EULA**: safe browsing hides and blocks the mod.
+  - confirmed **unfair advantage**: NOVA files the mod under SINGLE PLAYER ONLY.
+  - confirmed **undeclared AI**: NOVA marks the mod AI-ASSISTED.
+- Close a report without `confirmed` to reject it, or once a bug is fixed.
